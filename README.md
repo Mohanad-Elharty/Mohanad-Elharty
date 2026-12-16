@@ -2,7 +2,6 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Computer+Science+Student;Exploring+AI+Agents;Building+LLM+Applications;Learning+Machine+Learning)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Mohanad-Elharty&label=Profile%20Views&color=0e75b6&style=for-the-badge&center=true&vCenter=true&)
 
 ---
 
