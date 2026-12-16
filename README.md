@@ -1,6 +1,6 @@
 &#x20;\<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mohanad%20Elharty&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Aspiring%20AI%20Engineer&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:0f2027,50:203a43,100:2c5364\&height=220\&section=header\&text=Mohanad%20Elharty\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Computer%20Science%20Student%20%7C%20Aspiring%20AI%20Engineer\&descAlignY=58)"/>
-\</p>
+\</p> 
 
 \<p align="center">
 \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Computer+Science+Student;C%2B%2B+Developer;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Projects+%26+Solving+Problems](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&center=true\&vCenter=true\&width=750\&lines=Aspiring+AI+Engineer;Computer+Science+Student;C%2B%2B+Developer;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Projects+%26+Solving+Problems)"/>
