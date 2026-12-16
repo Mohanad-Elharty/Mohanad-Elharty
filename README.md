@@ -2,6 +2,22 @@
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Computer+Science+Student;Exploring+AI+Agents;Building+LLM+Applications;Learning+Machine+Learning)
 
+<p align="center">
+  <a href="mailto:m7elharty@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mohanad-elharty">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Mohanad-Elharty">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/MohanadEE/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+---
 
 ---
 
@@ -75,32 +91,24 @@ I'm passionate about programming, Artificial Intelligence, and building intellig
 
 ---
 
-## 📊 GitHub Statistics
+---
+
+## 🧩 Problem Solving & Competitive Programming
+
+I enjoy solving programming challenges and improving my problem-solving skills through algorithmic thinking and practical coding.
+
+- 🧠 Practice Data Structures and Algorithms.
+- 💡 Solve coding problems using C++.
+- ⚡ Improve logical thinking and algorithm optimization.
+- 🎯 Develop efficient solutions to challenging problems.
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mohanad-Elharty&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohanad-Elharty&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=Mohanad-Elharty&theme=tokyonight&hide_border=true" />
+  <a href="https://leetcode.com/u/MohanadEE/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 </p>
 
 ---
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="mailto:m7elharty@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohanad-elharty">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Mohanad-Elharty">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
 
 <p align="center">
   <b>Learning by building. Improving through problem-solving. 🚀</b>
