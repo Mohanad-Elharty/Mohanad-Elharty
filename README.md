@@ -1,6 +1,6 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mohanad%20Elharty&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20AI%20Engineer&descAlignY=58)
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=750&lines=Aspiring+AI+Engineer;Computer+Science+Student;Exploring+AI+Agents;Building+LLM+Applications;Learning+Machine+Learning)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=750&lines=AI+Engineer;Building+LLM+Applications)
 
 <p align="center">
   <a href="mailto:m7elharty@gmail.com">
