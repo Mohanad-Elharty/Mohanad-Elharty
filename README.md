@@ -54,7 +54,7 @@ I'm passionate about programming, Artificial Intelligence, and building intellig
 ## 💻 Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,c" />
 </p>
 
 ---
